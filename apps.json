@@ -368,6 +368,7 @@
         "Privacy-first: clipboard in memory only, sensitive clips never stored"
       ],
       "screenshots": [
+        "https://raw.githubusercontent.com/stedwick/BetterSwipeKeyboard/HEAD/store-assets/feature-graphic/feature-graphic.png",
         "https://raw.githubusercontent.com/stedwick/BetterSwipeKeyboard/HEAD/docs/screenshots/keyboard-dark.jpg",
         "https://raw.githubusercontent.com/stedwick/BetterSwipeKeyboard/HEAD/docs/screenshots/keyboard-light.jpg",
         "https://raw.githubusercontent.com/stedwick/BetterSwipeKeyboard/HEAD/docs/screenshots/keyboard-dark-foldable.jpg",
